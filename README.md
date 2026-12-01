@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0877-stone-game](https://github.com/demisewastaken/DSA/tree/master/0877-stone-game) |
 | [0896-monotonic-array](https://github.com/demisewastaken/DSA/tree/master/0896-monotonic-array) |
 | [0997-find-the-town-judge](https://github.com/demisewastaken/DSA/tree/master/0997-find-the-town-judge) |
+| [1046-last-stone-weight](https://github.com/demisewastaken/DSA/tree/master/1046-last-stone-weight) |
 | [1095-find-in-mountain-array](https://github.com/demisewastaken/DSA/tree/master/1095-find-in-mountain-array) |
 | [1109-corporate-flight-bookings](https://github.com/demisewastaken/DSA/tree/master/1109-corporate-flight-bookings) |
 | [1352-product-of-the-last-k-numbers](https://github.com/demisewastaken/DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -629,6 +630,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0215-kth-largest-element-in-an-array](https://github.com/demisewastaken/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/demisewastaken/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0506-relative-ranks](https://github.com/demisewastaken/DSA/tree/master/0506-relative-ranks) |
+| [1046-last-stone-weight](https://github.com/demisewastaken/DSA/tree/master/1046-last-stone-weight) |
 | [2974-minimum-number-game](https://github.com/demisewastaken/DSA/tree/master/2974-minimum-number-game) |
 ## Bucket Sort
 |  |
