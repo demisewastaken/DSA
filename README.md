@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0817-linked-list-components](https://github.com/demisewastaken/DSA/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/demisewastaken/DSA/tree/master/0819-most-common-word) |
 | [0877-stone-game](https://github.com/demisewastaken/DSA/tree/master/0877-stone-game) |
+| [0888-fair-candy-swap](https://github.com/demisewastaken/DSA/tree/master/0888-fair-candy-swap) |
 | [0896-monotonic-array](https://github.com/demisewastaken/DSA/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/demisewastaken/DSA/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/demisewastaken/DSA/tree/master/0912-sort-an-array) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0817-linked-list-components](https://github.com/demisewastaken/DSA/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/demisewastaken/DSA/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/demisewastaken/DSA/tree/master/0884-uncommon-words-from-two-sentences) |
+| [0888-fair-candy-swap](https://github.com/demisewastaken/DSA/tree/master/0888-fair-candy-swap) |
 | [0997-find-the-town-judge](https://github.com/demisewastaken/DSA/tree/master/0997-find-the-town-judge) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/demisewastaken/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1357-apply-discount-every-n-orders](https://github.com/demisewastaken/DSA/tree/master/1357-apply-discount-every-n-orders) |
@@ -340,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0350-intersection-of-two-arrays-ii](https://github.com/demisewastaken/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/demisewastaken/DSA/tree/master/0367-valid-perfect-square) |
 | [0528-random-pick-with-weight](https://github.com/demisewastaken/DSA/tree/master/0528-random-pick-with-weight) |
+| [0888-fair-candy-swap](https://github.com/demisewastaken/DSA/tree/master/0888-fair-candy-swap) |
 | [1095-find-in-mountain-array](https://github.com/demisewastaken/DSA/tree/master/1095-find-in-mountain-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/demisewastaken/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/demisewastaken/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -488,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0506-relative-ranks](https://github.com/demisewastaken/DSA/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/demisewastaken/DSA/tree/master/0561-array-partition) |
 | [0594-longest-harmonious-subsequence](https://github.com/demisewastaken/DSA/tree/master/0594-longest-harmonious-subsequence) |
+| [0888-fair-candy-swap](https://github.com/demisewastaken/DSA/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/demisewastaken/DSA/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/demisewastaken/DSA/tree/master/0912-sort-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/demisewastaken/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
