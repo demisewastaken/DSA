@@ -285,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0344-reverse-string](https://github.com/demisewastaken/DSA/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/demisewastaken/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/demisewastaken/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/demisewastaken/DSA/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/demisewastaken/DSA/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/demisewastaken/DSA/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/demisewastaken/DSA/tree/master/0680-valid-palindrome-ii) |
@@ -405,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0383-ransom-note](https://github.com/demisewastaken/DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/demisewastaken/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/demisewastaken/DSA/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/demisewastaken/DSA/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/demisewastaken/DSA/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/demisewastaken/DSA/tree/master/0412-fizz-buzz) |
 | [0500-keyboard-row](https://github.com/demisewastaken/DSA/tree/master/0500-keyboard-row) |
@@ -445,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/demisewastaken/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/demisewastaken/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/demisewastaken/DSA/tree/master/0213-house-robber-ii) |
+| [0392-is-subsequence](https://github.com/demisewastaken/DSA/tree/master/0392-is-subsequence) |
 | [0486-predict-the-winner](https://github.com/demisewastaken/DSA/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/demisewastaken/DSA/tree/master/0877-stone-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/demisewastaken/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
