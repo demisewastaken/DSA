@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0048-rotate-image](https://github.com/demisewastaken/DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/demisewastaken/DSA/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/demisewastaken/DSA/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/demisewastaken/DSA/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/demisewastaken/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/demisewastaken/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/demisewastaken/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -529,6 +530,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/demisewastaken/DSA/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/demisewastaken/DSA/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/demisewastaken/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/demisewastaken/DSA/tree/master/0287-find-the-duplicate-number) |
@@ -539,6 +541,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/demisewastaken/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/demisewastaken/DSA/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/demisewastaken/DSA/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/demisewastaken/DSA/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/demisewastaken/DSA/tree/master/0257-binary-tree-paths) |
 | [0797-all-paths-from-source-to-target](https://github.com/demisewastaken/DSA/tree/master/0797-all-paths-from-source-to-target) |
