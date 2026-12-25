@@ -1,33 +1,37 @@
-import java.util.*;
 
 class Solution {
-    String[][] map = {
-        {"a","b","c"},
-        {"d","e","f"},
-        {"g","h","i"},
-        {"j","k","l"},
-        {"m","n","o"},
-        {"p","q","r","s"},
-        {"t","u","v"},
-        {"w","x","y","z"}
-    };
-
     public List<String> letterCombinations(String digits) {
-        List<String> result = new ArrayList<>();
-        if (digits == null || digits.length() == 0) return result;
-        backtrack(digits, 0, "", result);
-        return result;
-    }
+        String[] array = {
+            "", "", "abc", "def", "ghi",
+            "jkl", "mno", "pqrs", "tuv", "wxyz"
+        };
 
-    private void backtrack(String digits, int index, String path, List<String> result) {
-        if (index == digits.length()) {
-            result.add(path);
-            return;
+        List<String> ans = new ArrayList<>();
+
+        if (digits.length() == 0) {
+            return ans;
         }
 
-        String[] letters = map[digits.charAt(index) - '2'];
-        for (String letter : letters) {
-            backtrack(digits, index + 1, path + letter, result);
+        for (int i = 0; i < digits.length(); i++) {
+            String temp = array[digits.charAt(i) - '0'];
+
+            List<String> current = new ArrayList<>();
+
+            for (int j = 0; j < temp.length(); j++) {
+                char c = temp.charAt(j);
+
+                if (ans.size() == 0) {
+                    current.add(c + "");
+                } else {
+                    for (int k = 0; k < ans.size(); k++) {
+                        current.add(ans.get(k) + c);
+                    }
+                }
+            }
+
+            ans = current;
         }
+
+        return ans;
     }
 }
