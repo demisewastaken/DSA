@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0026-remove-duplicates-from-sorted-array](https://github.com/demisewastaken/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0041-first-missing-positive](https://github.com/demisewastaken/DSA/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/demisewastaken/DSA/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/demisewastaken/DSA/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/demisewastaken/DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/demisewastaken/DSA/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/demisewastaken/DSA/tree/master/0066-plus-one) |
@@ -484,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0015-3sum](https://github.com/demisewastaken/DSA/tree/master/0015-3sum) |
+| [0047-permutations-ii](https://github.com/demisewastaken/DSA/tree/master/0047-permutations-ii) |
 | [0164-maximum-gap](https://github.com/demisewastaken/DSA/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/demisewastaken/DSA/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/demisewastaken/DSA/tree/master/0179-largest-number) |
@@ -547,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0017-letter-combinations-of-a-phone-number](https://github.com/demisewastaken/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/demisewastaken/DSA/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/demisewastaken/DSA/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/demisewastaken/DSA/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/demisewastaken/DSA/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/demisewastaken/DSA/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/demisewastaken/DSA/tree/master/0257-binary-tree-paths) |
