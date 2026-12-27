@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1046-last-stone-weight](https://github.com/demisewastaken/DSA/tree/master/1046-last-stone-weight) |
 | [1095-find-in-mountain-array](https://github.com/demisewastaken/DSA/tree/master/1095-find-in-mountain-array) |
 | [1109-corporate-flight-bookings](https://github.com/demisewastaken/DSA/tree/master/1109-corporate-flight-bookings) |
+| [1338-reduce-array-size-to-the-half](https://github.com/demisewastaken/DSA/tree/master/1338-reduce-array-size-to-the-half) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/demisewastaken/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1352-product-of-the-last-k-numbers](https://github.com/demisewastaken/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/demisewastaken/DSA/tree/master/1357-apply-discount-every-n-orders) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0884-uncommon-words-from-two-sentences](https://github.com/demisewastaken/DSA/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0888-fair-candy-swap](https://github.com/demisewastaken/DSA/tree/master/0888-fair-candy-swap) |
 | [0997-find-the-town-judge](https://github.com/demisewastaken/DSA/tree/master/0997-find-the-town-judge) |
+| [1338-reduce-array-size-to-the-half](https://github.com/demisewastaken/DSA/tree/master/1338-reduce-array-size-to-the-half) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/demisewastaken/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1357-apply-discount-every-n-orders](https://github.com/demisewastaken/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/demisewastaken/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -314,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0561-array-partition](https://github.com/demisewastaken/DSA/tree/master/0561-array-partition) |
 | [0680-valid-palindrome-ii](https://github.com/demisewastaken/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/demisewastaken/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1338-reduce-array-size-to-the-half](https://github.com/demisewastaken/DSA/tree/master/1338-reduce-array-size-to-the-half) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/demisewastaken/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/demisewastaken/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/demisewastaken/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -512,6 +515,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0888-fair-candy-swap](https://github.com/demisewastaken/DSA/tree/master/0888-fair-candy-swap) |
 | [0905-sort-array-by-parity](https://github.com/demisewastaken/DSA/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/demisewastaken/DSA/tree/master/0912-sort-an-array) |
+| [1338-reduce-array-size-to-the-half](https://github.com/demisewastaken/DSA/tree/master/1338-reduce-array-size-to-the-half) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/demisewastaken/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/demisewastaken/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/demisewastaken/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -727,6 +731,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0506-relative-ranks](https://github.com/demisewastaken/DSA/tree/master/0506-relative-ranks) |
 | [0912-sort-an-array](https://github.com/demisewastaken/DSA/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/demisewastaken/DSA/tree/master/1046-last-stone-weight) |
+| [1338-reduce-array-size-to-the-half](https://github.com/demisewastaken/DSA/tree/master/1338-reduce-array-size-to-the-half) |
 | [2974-minimum-number-game](https://github.com/demisewastaken/DSA/tree/master/2974-minimum-number-game) |
 ## Bucket Sort
 |  |
