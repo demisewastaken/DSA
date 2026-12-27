@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0486-predict-the-winner](https://github.com/demisewastaken/DSA/tree/master/0486-predict-the-winner) |
 | [0523-continuous-subarray-sum](https://github.com/demisewastaken/DSA/tree/master/0523-continuous-subarray-sum) |
 | [0528-random-pick-with-weight](https://github.com/demisewastaken/DSA/tree/master/0528-random-pick-with-weight) |
+| [0670-maximum-swap](https://github.com/demisewastaken/DSA/tree/master/0670-maximum-swap) |
 | [0836-rectangle-overlap](https://github.com/demisewastaken/DSA/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/demisewastaken/DSA/tree/master/0877-stone-game) |
 | [1154-day-of-the-year](https://github.com/demisewastaken/DSA/tree/master/1154-day-of-the-year) |
@@ -314,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0409-longest-palindrome](https://github.com/demisewastaken/DSA/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/demisewastaken/DSA/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/demisewastaken/DSA/tree/master/0561-array-partition) |
+| [0670-maximum-swap](https://github.com/demisewastaken/DSA/tree/master/0670-maximum-swap) |
 | [0680-valid-palindrome-ii](https://github.com/demisewastaken/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/demisewastaken/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1338-reduce-array-size-to-the-half](https://github.com/demisewastaken/DSA/tree/master/1338-reduce-array-size-to-the-half) |
