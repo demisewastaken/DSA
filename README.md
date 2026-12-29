@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0560-subarray-sum-equals-k](https://github.com/demisewastaken/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/demisewastaken/DSA/tree/master/0561-array-partition) |
 | [0594-longest-harmonious-subsequence](https://github.com/demisewastaken/DSA/tree/master/0594-longest-harmonious-subsequence) |
+| [0624-maximum-distance-in-arrays](https://github.com/demisewastaken/DSA/tree/master/0624-maximum-distance-in-arrays) |
 | [0682-baseball-game](https://github.com/demisewastaken/DSA/tree/master/0682-baseball-game) |
 | [0817-linked-list-components](https://github.com/demisewastaken/DSA/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/demisewastaken/DSA/tree/master/0819-most-common-word) |
@@ -316,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0409-longest-palindrome](https://github.com/demisewastaken/DSA/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/demisewastaken/DSA/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/demisewastaken/DSA/tree/master/0561-array-partition) |
+| [0624-maximum-distance-in-arrays](https://github.com/demisewastaken/DSA/tree/master/0624-maximum-distance-in-arrays) |
 | [0670-maximum-swap](https://github.com/demisewastaken/DSA/tree/master/0670-maximum-swap) |
 | [0680-valid-palindrome-ii](https://github.com/demisewastaken/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/demisewastaken/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
