@@ -1,22 +1,10 @@
 class Solution {
     public int findCenter(int[][] edges) {
-        int[] array = new int[100000 + 1];
-
-        for (int i = 0; i < edges.length; i++) {
-            int u = edges[i][0];
-            int v = edges[i][1];
-
-            array[u]++;
-            array[v]++;
+        if(edges[0][0] == edges[1][0] || edges[0][0] == edges[1][1]){
+            return edges[0][0];
         }
-        int max = Integer.MIN_VALUE;
-        int maxIndex = -1;
-        for (int i = 1; i < array.length; i++) {
-            if (array[i] > max) {
-                max = array[i];
-                maxIndex = i;
-            }
+        else{
+            return edges[0][1];
         }
-        return maxIndex;
     }
-}
+};
